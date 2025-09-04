@@ -1,0 +1,8 @@
+{
+  "title": "手動認証で作成したミーティング",
+  "meet_link": "https://meet.google.com/ots-bwin-jdw",
+  "calendar_link": "https://www.google.com/calendar/event?eid=cGpjdml1YTc3OGo3MWk5Mmd2dGVwMXU0cWMga2ludGFyb3Jpby51a0Bt",
+  "start_time": "2025-09-03T19:56:40.324734",
+  "authentication_method": "Manual OAuth (no localhost)",
+  "success": true
+}
